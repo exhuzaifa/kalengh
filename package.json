@@ -7,10 +7,10 @@
     "homepage": "https://exhuzaifa.vercel.app",
     "repository": {
         "type": "git",
-        "url": "https://github.com/Techsynx/kalengh.git"
+        "url": "https://github.com/exhuzaifa/kalengh.git"
     },
     "bugs": {
-        "url": "https://github.com/Techsynx/kalengh/issues"
+        "url": "https://github.com/exhuzaifa/kalengh/issues"
     },
     "scripts": {
         "start": "electron-forge start",
